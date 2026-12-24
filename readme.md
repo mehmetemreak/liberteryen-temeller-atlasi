@@ -26,16 +26,16 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 | Bölüm | İçerik |
 | :--- | :--- |
 | **Düşünür haritası** | 39 düşünür, iki eksende: X hakların bağlayıcılığının kaynağı (doğal haklardan konvansiyona), Y meşru zorlamanın kapsamı (mutlak egemenden devletsiz düzene). Her koordinatın gerekçesi yazılı; tek noktaya sığmayan düşünürler çubuk ya da okla gösterilir. Türkçe karakterlere duyarlı arama ve aileye göre filtre. |
-| **Konumunu bul** | Gerçek ayrım noktalarını test eden 10 soru: hakların kaynağı, yan kısıtlar, ilk edinim, siyasi otorite, uygulama, sosyal minimum, kölelik sözleşmesi, göç, demokrasi, ses ve çıkış. Sonuç, ağırlıklı bir konum ve en yakın üç düşünürdür. Liberteryen olmayan cevaplar da var: ortak mülkiyet, mutlak egemen, geniş sosyal devlet ya da komünler seçilirse sonuç “haritanın dışındasın” der ve ayrılınan noktayı yazar. |
-| **Tavırların** | Atlastaki 57 iddiaya "katılıyorum / katılmıyorum / emin değilim" diye tavır alırsın; hepsi tek listede, cevaplanmamışlar ayrı filtrelenir. |
-| **Tutarlılık analizi** | Elle yazılmış ve sayfada açıkça listelenmiş 23 gerilim kuralı. Puan yok, yalnızca gerilim listesi; her gerilimin yanında bir düşünürün o gerilimle nasıl uğraştığı yazar. |
+| **Konumunu bul** | Gerçek ayrım noktalarını test eden 10 soru: hakların kaynağı, yan kısıtlar, ilk edinim, siyasi otorite, uygulama, sosyal minimum, kölelik sözleşmesi, göç, demokrasi, ses ve çıkış. Sonuç, ağırlıklı bir konum ve en yakın üç düşünürdür. Liberteryen olmayan cevaplar da var: ortak mülkiyet, mutlak egemen, geniş sosyal devlet ya da komünler seçilirse sonuç “haritanın dışındasın” der ve ayrılınan noktayı yazar. Sol cevaplar için sonuç dört gelenekten birini (liberal eşitlikçilik, demokratik sosyalizm, Marksizm, sosyal anarşizm), liberteryenlerle ortak yanı ve karşılıklı itirazları gösterir. |
+| **Tavırların** | Atlastaki 61 iddiaya "katılıyorum / katılmıyorum / emin değilim" diye tavır alırsın; hepsi tek listede, cevaplanmamışlar ayrı filtrelenir. |
+| **Tutarlılık analizi** | Elle yazılmış ve sayfada açıkça listelenmiş 27 gerilim kuralı. Puan yok, yalnızca gerilim listesi; her gerilimin yanında bir düşünürün o gerilimle nasıl uğraştığı yazar. |
 | **Arkadaşlarla karşılaştırma** | Cevapların kısa bir koda dönüşür ve bağlantıya eklenir. En fazla 10 kişi aynı haritada görünür; farklı cevaplanan sorular, zıt tavırlar ve gerilim sayıları listelenir. |
 | **Temeller** | Dokuz aile ve çeper: ana iddia, en güçlü savunu, ana metinler, en güçlü itiraz ve o temeli seçenin devraldığı sorun. |
 | **Açık sorunlar ve ampirik notlar** | İlk edinim, uygulama ve tekel, kamusal mallar, özgür irade, doğa durumu, göç, fikri mülkiyet, çocuklar, çevre, kürtaj, savaş, ceza. 15 ampirik not, iddiaların dayandığı olgusal öncülleri bugünkü veriyle değerlendirir. |
 | **Düşünce deneyleri** | Wilt Chamberlain, deneyim makinesi, köle masalı, domates suyu, kanunsuz kahraman, koruma ajansları, kamp gezisi, göz piyangosu, başlangıç durumu: hangi sezgiye dayandıkları ve kimin nasıl itiraz ettiği. |
 | **Tartışma kronolojisi** | 1849'dan 2023'e 28 kayıt: Nozick ile Rothbard, Cowen ile Caplan ve Stringham, Freeman ile Tomasi, federalizm ve çok merkezlilik hattı. |
 | **Dış eleştiriler ve çeper** | Nagel, G. A. Cohen, Samuel Freeman, Murphy ve Nagel, Okin ve Pateman, Pettit ve Anderson; çeperde Hobbes, Stirner, Georgism, Ostrom, neoreaksiyon. |
-| **Okuma listesi** | 95 eser; künyeler kütüphane, dergi ya da yayıncı kayıtlarıyla karşılaştırıldı. |
+| **Okuma listesi** | 101 eser; künyeler kütüphane, dergi ya da yayıncı kayıtlarıyla karşılaştırıldı. |
 
 ## Nasıl kullanılır
 
