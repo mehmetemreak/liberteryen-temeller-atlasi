@@ -26,7 +26,7 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 | Bölüm | İçerik |
 | :--- | :--- |
 | **Düşünür haritası** | 39 düşünür, iki eksende: X hakların bağlayıcılığının kaynağı (doğal haklardan konvansiyona), Y meşru zorlamanın kapsamı (mutlak egemenden devletsiz düzene). Her koordinatın gerekçesi yazılı; tek noktaya sığmayan düşünürler çubuk ya da okla gösterilir. Türkçe karakterlere duyarlı arama ve aileye göre filtre. |
-| **Konumunu bul** | Gerçek ayrım noktalarını test eden 10 soru: hakların kaynağı, yan kısıtlar, ilk edinim, siyasi otorite, uygulama, sosyal minimum, kölelik sözleşmesi, göç, demokrasi, ses ve çıkış. Sonuç, ağırlıklı bir konum ve en yakın üç düşünürdür. |
+| **Konumunu bul** | Gerçek ayrım noktalarını test eden 10 soru: hakların kaynağı, yan kısıtlar, ilk edinim, siyasi otorite, uygulama, sosyal minimum, kölelik sözleşmesi, göç, demokrasi, ses ve çıkış. Sonuç, ağırlıklı bir konum ve en yakın üç düşünürdür. Liberteryen olmayan cevaplar da var: ortak mülkiyet, mutlak egemen, geniş sosyal devlet ya da komünler seçilirse sonuç “haritanın dışındasın” der ve ayrılınan noktayı yazar. |
 | **Tavırların** | Atlastaki 57 iddiaya "katılıyorum / katılmıyorum / emin değilim" diye tavır alırsın; hepsi tek listede, cevaplanmamışlar ayrı filtrelenir. |
 | **Tutarlılık analizi** | Elle yazılmış ve sayfada açıkça listelenmiş 23 gerilim kuralı. Puan yok, yalnızca gerilim listesi; her gerilimin yanında bir düşünürün o gerilimle nasıl uğraştığı yazar. |
 | **Arkadaşlarla karşılaştırma** | Cevapların kısa bir koda dönüşür ve bağlantıya eklenir. En fazla 10 kişi aynı haritada görünür; farklı cevaplanan sorular, zıt tavırlar ve gerilim sayıları listelenir. |
@@ -88,7 +88,7 @@ Atlas hiçbir veri toplamaz. Cevapların ve tavırların yalnızca kendi tarayı
 
 İçerik düzeltmeleri, yeni düşünür ya da gerilim kuralı önerileri ve kaynak düzeltmeleri için Issue açabilir ya da Pull Request gönderebilirsin.
 
-**Önemli kural:** `index.html` içindeki `CL` (iddialar) listesine yeni iddia yalnızca **sona** eklenir. Paylaşım bağlantıları iddiaların sırasına dayandığı için araya ekleme, silme ya da yeniden sıralama eski bağlantıları bozar. Konum bulucuya soru eklenirse, paylaşım kodundaki sürüm numarası artırılmalıdır.
+**Önemli kural:** `index.html` içindeki `CL` (iddialar) listesine yeni iddia yalnızca **sona** eklenir. Paylaşım bağlantıları iddiaların sırasına dayandığı için araya ekleme, silme ya da yeniden sıralama eski bağlantıları bozar. Konum bulucuya soru eklenirse, paylaşım kodundaki sürüm numarası artırılmalıdır. Yeni şık ise yalnızca sorunun sonuna eklenir; bir soruda en fazla 7 şık olabilir (5. soru dolu).
 
 ## Lisans
 
