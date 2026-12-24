@@ -2,13 +2,13 @@
 
 **Canlı site:** https://mehmetemreak.github.io/liberteryen-temeller-atlasi/
 
-**Liberteryen Temeller Atlası**, liberteryen siyaset felsefesini Türkçe anlatan ücretsiz, interaktif bir başvuru kaynağıdır. Nozick, Rothbard, Hayek, Rand, Mises, Hoppe, Huemer, Steiner ve 29 düşünürü daha iki eksenli bir haritada gösterir. Haklar nereden gelir, devlet ne kadar zorlayabilir, ilk edinim nasıl meşru olur gibi soruların etrafında doğal haklar, sonuççuluk, sözleşmecilik, kamusal akıl, sol liberteryenlik ve anarko-kapitalizm arasındaki tartışmaları karşılaştırır.
+**Liberteryen Temeller Atlası**, liberteryen siyaset felsefesini Türkçe anlatan ücretsiz, interaktif bir başvuru kaynağıdır. Nozick, Rothbard, Hayek, Rand, Mises, Hoppe, Huemer, Steiner ve 31 düşünürü daha iki eksenli bir haritada gösterir. Haklar nereden gelir, devlet ne kadar zorlayabilir, ilk edinim nasıl meşru olur gibi soruların etrafında doğal haklar, sonuççuluk, sözleşmecilik, kamusal akıl, sol liberteryenlik ve anarko-kapitalizm arasındaki tartışmaları karşılaştırır.
 
 Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara tavır alır, sonucunu arkadaşlarınla tek bir bağlantıyla karşılaştırırsın.
 
 > **Aynı sonuç, ayrı temeller.** Liberteryenler çoğu zaman devletin dar tutulması gerektiğinde anlaşır, ama nedeninde ayrışır. Atlas bu ayrışmayı okuma ilkesi olarak kullanır: her temel, kendine özgü bir sorunu devralır.
 
-*English summary: An interactive, Turkish-language atlas of libertarian political philosophy. It maps 37 thinkers on two axes (where rights come from, how much coercion is legitimate), includes a 10-question position finder, a shareable serverless comparison for up to 10 friends, a hand-written consistency analysis, empirical notes on factual premises, thought experiments, a debate timeline and an annotated reading list. Single HTML file, no build step, no tracking.*
+*English summary: An interactive, Turkish-language atlas of libertarian political philosophy. It maps 39 thinkers on two axes (where rights come from, how much coercion is legitimate), includes a 10-question position finder, a shareable serverless comparison for up to 10 friends, a hand-written consistency analysis, empirical notes on factual premises, thought experiments, a debate timeline and an annotated reading list. Single HTML file, no build step, no tracking.*
 
 ## İçindekiler
 
@@ -25,17 +25,17 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 
 | Bölüm | İçerik |
 | :--- | :--- |
-| **Düşünür haritası** | 37 düşünür, iki eksende: X hakların bağlayıcılığının kaynağı (doğal haklardan konvansiyona), Y meşru zorlamanın kapsamı (mutlak egemenden devletsiz düzene). Her koordinatın gerekçesi yazılı; tek noktaya sığmayan düşünürler çubuk ya da okla gösterilir. Türkçe karakterlere duyarlı arama ve aileye göre filtre. |
+| **Düşünür haritası** | 39 düşünür, iki eksende: X hakların bağlayıcılığının kaynağı (doğal haklardan konvansiyona), Y meşru zorlamanın kapsamı (mutlak egemenden devletsiz düzene). Her koordinatın gerekçesi yazılı; tek noktaya sığmayan düşünürler çubuk ya da okla gösterilir. Türkçe karakterlere duyarlı arama ve aileye göre filtre. |
 | **Konumunu bul** | Gerçek ayrım noktalarını test eden 10 soru: hakların kaynağı, yan kısıtlar, ilk edinim, siyasi otorite, uygulama, sosyal minimum, kölelik sözleşmesi, göç, demokrasi, ses ve çıkış. Sonuç, ağırlıklı bir konum ve en yakın üç düşünürdür. |
-| **Tavırların** | Atlastaki 46 iddiaya "katılıyorum / katılmıyorum / emin değilim" diye tavır alırsın; hepsi tek listede, cevaplanmamışlar ayrı filtrelenir. |
-| **Tutarlılık analizi** | Elle yazılmış ve sayfada açıkça listelenmiş 20 gerilim kuralı. Puan yok, yalnızca gerilim listesi; her gerilimin yanında bir düşünürün o gerilimle nasıl uğraştığı yazar. |
+| **Tavırların** | Atlastaki 57 iddiaya "katılıyorum / katılmıyorum / emin değilim" diye tavır alırsın; hepsi tek listede, cevaplanmamışlar ayrı filtrelenir. |
+| **Tutarlılık analizi** | Elle yazılmış ve sayfada açıkça listelenmiş 23 gerilim kuralı. Puan yok, yalnızca gerilim listesi; her gerilimin yanında bir düşünürün o gerilimle nasıl uğraştığı yazar. |
 | **Arkadaşlarla karşılaştırma** | Cevapların kısa bir koda dönüşür ve bağlantıya eklenir. En fazla 10 kişi aynı haritada görünür; farklı cevaplanan sorular, zıt tavırlar ve gerilim sayıları listelenir. |
 | **Temeller** | Dokuz aile ve çeper: ana iddia, en güçlü savunu, ana metinler, en güçlü itiraz ve o temeli seçenin devraldığı sorun. |
-| **Açık sorunlar ve ampirik notlar** | İlk edinim, uygulama ve tekel, kamusal mallar, özgür irade, doğa durumu, göç, fikri mülkiyet, çocuklar, çevre. 15 ampirik not, iddiaların dayandığı olgusal öncülleri bugünkü veriyle değerlendirir. |
+| **Açık sorunlar ve ampirik notlar** | İlk edinim, uygulama ve tekel, kamusal mallar, özgür irade, doğa durumu, göç, fikri mülkiyet, çocuklar, çevre, kürtaj, savaş, ceza. 15 ampirik not, iddiaların dayandığı olgusal öncülleri bugünkü veriyle değerlendirir. |
 | **Düşünce deneyleri** | Wilt Chamberlain, deneyim makinesi, köle masalı, domates suyu, kanunsuz kahraman, koruma ajansları, kamp gezisi, göz piyangosu, başlangıç durumu: hangi sezgiye dayandıkları ve kimin nasıl itiraz ettiği. |
-| **Tartışma kronolojisi** | 1849'dan 2023'e 26 kayıt: Nozick ile Rothbard, Cowen ile Caplan ve Stringham, Freeman ile Tomasi, federalizm ve çok merkezlilik hattı. |
+| **Tartışma kronolojisi** | 1849'dan 2023'e 28 kayıt: Nozick ile Rothbard, Cowen ile Caplan ve Stringham, Freeman ile Tomasi, federalizm ve çok merkezlilik hattı. |
 | **Dış eleştiriler ve çeper** | Nagel, G. A. Cohen, Samuel Freeman, Murphy ve Nagel, Okin ve Pateman, Pettit ve Anderson; çeperde Hobbes, Stirner, Georgism, Ostrom, neoreaksiyon. |
-| **Okuma listesi** | 85 eser; künyesi doğrulananlar ✓, doğrulanmayanlar ○ ile işaretli. |
+| **Okuma listesi** | 95 eser; künyesi doğrulananlar ✓, doğrulanmayanlar ○ ile işaretli. |
 
 ## Nasıl kullanılır
 
@@ -47,7 +47,7 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 
 ## Haritadaki düşünürler
 
-- **Doğal haklar:** John Locke, Frédéric Bastiat, Robert Nozick, Murray Rothbard, Loren Lomasky, Chandran Kukathas
+- **Doğal haklar:** John Locke, Frédéric Bastiat, Robert Nozick, Murray Rothbard, Loren Lomasky, Lysander Spooner, Chandran Kukathas
 - **Sonuççu:** Gustave de Molinari, Ludwig von Mises, Milton Friedman, David Friedman, Bruno Frey ve Reiner Eichenberger, Ilya Somin
 - **Evrimsel / konvansiyonel:** David Hume, Adam Smith, Friedrich Hayek
 - **Sözleşmeci:** James Buchanan, David Gauthier, Jan Narveson
@@ -56,7 +56,7 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 - **Serpilme etiği (Objektivizm, neo-Aristotelesçi):** Ayn Rand, Douglas Rasmussen ve Douglas Den Uyl
 - **Sezgici:** Michael Huemer
 - **Sol liberteryen:** Herbert Spencer, Hillel Steiner, Peter Vallentyne, Michael Otsuka
-- **Çeper:** Thomas Hobbes, Max Stirner, Henry George, Elinor Ostrom, Vincent Ostrom, Charles Tiebout, Barry Weingast, Curtis Yarvin
+- **Çeper:** Thomas Hobbes, Max Stirner, Benjamin Tucker, Henry George, Elinor Ostrom, Vincent Ostrom, Charles Tiebout, Barry Weingast, Curtis Yarvin
 
 ## Yöntem ve kaynaklar
 
@@ -82,7 +82,7 @@ Atlas hiçbir veri toplamaz. Cevapların ve tavırların yalnızca kendi tarayı
   ```
 
 - **Görünüm:** Açık ve koyu tema, telefondan masaüstüne duyarlı yerleşim.
-- **Paylaşım kodu:** Cevaplar ve tavırlar bit düzeyinde paketlenip base64url ile kodlanır; kodun başındaki sürüm baytı sayesinde eski 7 soruluk bağlantılar da okunmaya devam eder.
+- **Paylaşım kodu:** Cevaplar ve tavırlar bit düzeyinde paketlenip base64url ile kodlanır; kodun başındaki sürüm baytı sayesinde eski 7 soruluk bağlantılar da okunmaya devam eder. `onizleme.png`, bağlantı paylaşıldığında görünen önizleme görselidir.
 
 ## Katkıda bulunma
 
