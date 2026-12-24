@@ -35,7 +35,7 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 | **Düşünce deneyleri** | Wilt Chamberlain, deneyim makinesi, köle masalı, domates suyu, kanunsuz kahraman, koruma ajansları, kamp gezisi, göz piyangosu, başlangıç durumu: hangi sezgiye dayandıkları ve kimin nasıl itiraz ettiği. |
 | **Tartışma kronolojisi** | 1849'dan 2023'e 28 kayıt: Nozick ile Rothbard, Cowen ile Caplan ve Stringham, Freeman ile Tomasi, federalizm ve çok merkezlilik hattı. |
 | **Dış eleştiriler ve çeper** | Nagel, G. A. Cohen, Samuel Freeman, Murphy ve Nagel, Okin ve Pateman, Pettit ve Anderson; çeperde Hobbes, Stirner, Georgism, Ostrom, neoreaksiyon. |
-| **Okuma listesi** | 95 eser; künyesi doğrulananlar ✓, doğrulanmayanlar ○ ile işaretli. |
+| **Okuma listesi** | 95 eser; künyeler kütüphane, dergi ya da yayıncı kayıtlarıyla karşılaştırıldı. |
 
 ## Nasıl kullanılır
 
@@ -61,7 +61,7 @@ Atlası okumakla kalmaz, kendi konumunu bulursun: on soruyu cevaplar, iddialara 
 ## Yöntem ve kaynaklar
 
 - **Pozisyonlar** öncelikle Stanford Encyclopedia of Philosophy (SEP) ve Internet Encyclopedia of Philosophy (IEP) girişlerine göre kontrol edildi.
-- **Künyeler** yayıncı, dergi ve kütüphane kayıtlarından doğrulandı; doğrulanamayanlar sayfada açıkça işaretli.
+- **Künyeler** yayıncı, dergi ve kütüphane kayıtlarından doğrulandı; doğrulamanın sınırları sayfadaki yöntem bölümünde yazılı.
 - **Kodlama** bir yorumdur, ölçüm değil. Her düşünürün X ve Y düzeyi gerekçesiyle birlikte sayfada yazılıdır.
 - **Ampirik notlar** ilkeleri değil, olgusal öncülleri değerlendirir: veri bir öncülü destekler ya da zayıflatır, ama bir normu çürütmez.
 - **Tarafsızlık:** Hiçbir aile ya da düşünür "doğru cevap" olarak sunulmaz; her temelin en güçlü savunusu ve en güçlü itirazı birlikte verilir.
